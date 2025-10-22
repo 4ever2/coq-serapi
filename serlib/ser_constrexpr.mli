@@ -95,7 +95,7 @@ type with_declaration_ast = Constrexpr.with_declaration_ast
 
 val with_declaration_ast_of_sexp : Sexp.t -> with_declaration_ast
 val sexp_of_with_declaration_ast : with_declaration_ast -> Sexp.t
-val with_declaration_ast_of_yojson : Yojson.Safe.t -> (with_declaration_ast, string) Result.result
+val with_declaration_ast_of_yojson : Yojson.Safe.t -> (with_declaration_ast, string) Ppx_deriving_runtime.Result.result
 val with_declaration_ast_to_yojson : with_declaration_ast -> Yojson.Safe.t
 
 type module_ast = Constrexpr.module_ast [@@deriving sexp,yojson,hash,compare]
